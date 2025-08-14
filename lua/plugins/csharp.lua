@@ -102,23 +102,7 @@ return {
     end,
   },
 
-  -- Conform.nvim formatter configuration (recommended approach)
-  {
-    "stevearc/conform.nvim",
-    optional = true,
-    opts = {
-      formatters_by_ft = {
-        cs = { "csharpier" },
-      },
-      formatters = {
-        csharpier = {
-          command = "dotnet-csharpier",
-          args = { "--write-stdout" },
-          stdin = true,
-        },
-      },
-    },
-  },
+  -- Note: Conform.nvim formatter configuration is now in lua/plugins/conform.lua
 
   -- Enhanced neotest configuration for C# testing
   {
@@ -218,14 +202,7 @@ return {
           vim.opt_local.tabstop = 4
           vim.opt_local.shiftwidth = 4
           vim.opt_local.expandtab = true
-
-          -- Enable format on save for C# files
-          vim.api.nvim_create_autocmd("BufWritePre", {
-            buffer = 0,
-            callback = function()
-              vim.lsp.buf.format({ async = false })
-            end,
-          })
+          -- Note: Format on save is now handled by Conform.nvim globally
         end,
       })
     end,

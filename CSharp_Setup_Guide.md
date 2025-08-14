@@ -40,9 +40,11 @@ Your LazyVim setup now includes comprehensive C# support with:
 - `gd` - Enhanced go-to-definition with decompilation support
 
 ### Formatting
-- **Automatic formatting** on save for C# files
-- **CSharpier integration** with Conform.nvim
+- **✅ Auto-format on save** for C# files using Conform.nvim
+- **CSharpier integration** (v0.29.2) with intelligent formatting
 - **EditorConfig compliance** for consistent project formatting
+- **Multi-language support** - format JavaScript, Python, Lua, etc.
+- **Smart formatting** with timeout protection and error handling
 
 ### Testing & Debugging
 - **Test Discovery**: Automatically finds and runs your C# tests
